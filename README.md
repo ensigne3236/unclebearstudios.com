@@ -22,10 +22,10 @@ GitHub Pages custom-domain documentation: https://docs.github.com/en/pages/confi
 - `robots.txt`, `sitemap.xml`, `CNAME`: production domain configuration.
 - `.github/workflows/validate.yml`: dependency-free local-link and document checks on pushes and pull requests.
 
-The v2.1.2 preview URL and contact email were carried over from the Sweitzer Ventures website. Confirm the Google Drive file is publicly downloadable and is still the intended preview before launch. The game itself is not included in this repository.
+The playable game is served directly from `play/index.html` and its `play/assets/` directory. The site does not offer a downloadable game installer; players can export their own save file from the browser game.
 
 Accessibility is described as a studio goal, not a claim that the preview game meets a particular standard. The founder story is written in first person based on Brandon's supplied account.
 
 ## Review before launch
 
-Check the site at desktop and mobile widths, navigate every link with a keyboard, download the game while signed out of Google, and confirm domain ownership, DNS, and HTTPS settings. The included checks do not replace browser or accessibility testing.
+Check the site at desktop and mobile widths, navigate every link with a keyboard, confirm the browser game and its assets load, and confirm domain ownership, DNS, and HTTPS settings. The included checks do not replace browser or accessibility testing.
