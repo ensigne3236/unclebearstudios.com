@@ -4,6 +4,9 @@
 .founder-hero figure,.founder-cards figure{margin:0}
 .founder-hero img,.founder-cards img{width:100%;height:auto;border-radius:9px}
 .founder-hero figcaption{font-size:.86rem;color:var(--muted);margin-top:.7rem}
+.family-portrait{max-width:850px;margin:2rem 0 0}
+.family-portrait img{width:100%;height:auto;border-radius:9px}
+.family-portrait figcaption{font-size:.86rem;color:var(--muted);margin-top:.7rem}
 .founder-section{padding:3.5rem 0;border-top:1px solid var(--line)}
 .founder-section h2{font-size:clamp(2.1rem,4vw,3.6rem);margin-bottom:1.4rem}
 .founder-prose,.section-intro{max-width:740px;color:var(--muted);font-size:1.06rem}
