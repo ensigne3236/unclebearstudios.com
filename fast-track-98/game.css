@@ -1,0 +1,34 @@
+.game-page{width:min(1100px,calc(100% - 5rem));margin:auto}
+.game-intro{padding:5rem 0 3.5rem}
+.game-intro h1 em{display:inline;color:var(--gold)}
+.game-intro .intro{max-width:680px}
+.feature-section{padding:3.5rem 0;border-top:1px solid var(--line)}
+.feature-section h2{font-size:clamp(2rem,4vw,3.5rem);margin-bottom:1rem}
+.feature-section h3{font-size:1.4rem;margin-bottom:.65rem}
+.feature-section p:not(.eyebrow){color:var(--muted)}
+.character-gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1rem;margin-top:1.8rem}
+.character-gallery figure{margin:0;background:var(--blue);border-radius:8px;overflow:hidden}
+.character-gallery img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.character-gallery figcaption{padding:.55rem .75rem;font-weight:750}
+.map-feature,.portrait-feature{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:center;margin-top:1.6rem}
+.map-feature img,.location-gallery img{width:100%;border-radius:7px}
+.location-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.3rem;margin-top:2rem}
+.location-gallery article{background:var(--blue);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.location-gallery img{aspect-ratio:4/3;object-fit:cover;border-radius:0}
+.location-gallery article div{padding:1rem 1.15rem}
+.location-gallery p{margin:0}
+.portrait-feature{grid-template-columns:minmax(180px,320px) 1fr}
+.portrait-feature>img,.social-portraits{background:var(--blue);border-radius:8px}
+.portrait-feature>img{width:100%;max-height:380px;object-fit:contain}
+.social-portraits{display:flex;align-items:end;justify-content:center;overflow:hidden}
+.social-portraits img{width:50%;height:250px;object-fit:contain;object-position:bottom}
+.game-cta{padding-bottom:5rem}
+@media(max-width:760px){
+ .game-page{width:calc(100% - 2.5rem)}
+ .game-intro{padding:3rem 0 2.5rem}
+ .feature-section{padding:2.5rem 0}
+ .character-gallery,.location-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+ .map-feature,.portrait-feature{grid-template-columns:1fr;gap:1rem}
+ .portrait-feature>img,.social-portraits{max-width:320px}
+}
+@media(max-width:400px){.location-gallery{grid-template-columns:1fr}}
