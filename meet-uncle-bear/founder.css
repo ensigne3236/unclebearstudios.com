@@ -1,0 +1,18 @@
+.founder-page{width:min(1100px,calc(100% - 5rem));margin:auto}
+.founder-hero{display:grid;grid-template-columns:1.2fr .8fr;gap:4rem;align-items:center;padding:5rem 0}
+.founder-hero h1 em{color:var(--gold)}
+.founder-hero figure,.founder-cards figure{margin:0}
+.founder-hero img,.founder-cards img{width:100%;height:auto;border-radius:9px}
+.founder-hero figcaption{font-size:.86rem;color:var(--muted);margin-top:.7rem}
+.founder-section{padding:3.5rem 0;border-top:1px solid var(--line)}
+.founder-section h2{font-size:clamp(2.1rem,4vw,3.6rem);margin-bottom:1.4rem}
+.founder-prose,.section-intro{max-width:740px;color:var(--muted);font-size:1.06rem}
+.founder-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem;margin-top:2rem}
+.founder-cards figure{border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--blue)}
+.founder-cards img{border-radius:0;aspect-ratio:3/2;object-fit:cover}
+.founder-cards img{object-position:center 25%}
+.founder-cards figcaption{padding:1.2rem}
+.founder-cards h3{font-size:1.35rem;margin-bottom:.7rem}
+.founder-cards p,.founder-link{color:var(--muted);margin:0}
+.founder-link{margin-top:1.3rem}
+@media(max-width:760px){.founder-page{width:calc(100% - 2.5rem)}.founder-hero,.founder-cards{grid-template-columns:1fr;gap:1.5rem}.founder-hero{padding:3rem 0}.founder-hero figure{max-width:440px}.founder-section{padding:2.5rem 0}}
